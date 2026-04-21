@@ -1,3 +1,3 @@
 # README #
 
-This is a trial
+We made this changes to try the push function on Git
